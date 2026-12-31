@@ -875,5 +875,38 @@ footer small {
 
 
 
+/* FIRST CUSTOMER SECTION */
+
+.first-customer-section {
+    text-align: center;
+}
+
+.first-customer-image {
+    width: 100%;
+    max-width: 500px;
+    margin: 30px auto 0;
+    overflow: hidden;
+    border: 2px solid #ff2028;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(255, 32, 40, 0.15);
+}
+
+.first-customer-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Mobile adjustment */
+@media (max-width: 600px) {
+    .first-customer-image {
+        max-width: 90%;
+        margin: 20px auto 0;
+    }
+}
+
+
+
+
 
 
